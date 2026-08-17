@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oppgave: - Lag en visuell teller!</title>
+</head>
+<body>
+    <div id="output"></div>
+    <button onclick="setNumLow()">Decrease</button>
+    <button onclick="setNumHigh()">Increase</button>
+
+    <script>
+
+        // var number = 5; //int
+        // var floatnumber = 5.5; //kommaseparert tall
+        // var text = "Tekst her"; //string
+        // var enkeltTegn = "a"; //char
+        // var booleans = true; //booleans
+
+        var outputDiv = document.getElementById('output');
+        var numToShow = 0;
+
+        function setNumLow(){
+            numToShow --;
+            outputDiv.innerHTML = numToShow;
+        }
+
+        function setNumHigh(){
+            numToShow ++;
+            outputDiv.innerHTML = numToShow;
+        }        
+
+    </script>
+
+</body>
+</html>
